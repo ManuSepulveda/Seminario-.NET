@@ -1,0 +1,31 @@
+int n = int.Parse (args[0]);
+for (int i=1; i <= n; i++)
+{
+    if (Esprimo(i))
+    {
+        Console.WriteLine ("el numero " + i+ " es primo");
+    }
+    else
+    {
+                Console.WriteLine ("el numero " + i+ " NOOO es primo");
+
+    }
+}
+
+
+bool Esprimo (int n)
+{
+    bool aux= true;
+    for (int i=2; i<= Math.Sqrt(n); i++)
+    {
+        if (n % i == 0)
+        {
+            aux= false;
+            break;
+        }
+    }
+    return aux;
+}
+
+
+

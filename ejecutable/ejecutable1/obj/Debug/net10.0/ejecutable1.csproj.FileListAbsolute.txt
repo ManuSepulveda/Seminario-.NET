@@ -1,0 +1,14 @@
+C:\Users\manus\proyectosDotnet\ejecutable\ejecutable1\bin\Debug\net10.0\ejecutable1.exe
+C:\Users\manus\proyectosDotnet\ejecutable\ejecutable1\bin\Debug\net10.0\ejecutable1.deps.json
+C:\Users\manus\proyectosDotnet\ejecutable\ejecutable1\bin\Debug\net10.0\ejecutable1.runtimeconfig.json
+C:\Users\manus\proyectosDotnet\ejecutable\ejecutable1\bin\Debug\net10.0\ejecutable1.dll
+C:\Users\manus\proyectosDotnet\ejecutable\ejecutable1\bin\Debug\net10.0\ejecutable1.pdb
+C:\Users\manus\proyectosDotnet\ejecutable\ejecutable1\obj\Debug\net10.0\ejecutable1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\manus\proyectosDotnet\ejecutable\ejecutable1\obj\Debug\net10.0\ejecutable1.AssemblyInfoInputs.cache
+C:\Users\manus\proyectosDotnet\ejecutable\ejecutable1\obj\Debug\net10.0\ejecutable1.AssemblyInfo.cs
+C:\Users\manus\proyectosDotnet\ejecutable\ejecutable1\obj\Debug\net10.0\ejecutable1.csproj.CoreCompileInputs.cache
+C:\Users\manus\proyectosDotnet\ejecutable\ejecutable1\obj\Debug\net10.0\ejecutable1.dll
+C:\Users\manus\proyectosDotnet\ejecutable\ejecutable1\obj\Debug\net10.0\refint\ejecutable1.dll
+C:\Users\manus\proyectosDotnet\ejecutable\ejecutable1\obj\Debug\net10.0\ejecutable1.pdb
+C:\Users\manus\proyectosDotnet\ejecutable\ejecutable1\obj\Debug\net10.0\ejecutable1.genruntimeconfig.cache
+C:\Users\manus\proyectosDotnet\ejecutable\ejecutable1\obj\Debug\net10.0\ref\ejecutable1.dll
